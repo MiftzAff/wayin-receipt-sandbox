@@ -10,6 +10,10 @@ one place pitched with a checked number, the scout's question
 answered with the place's own rule, and the receipt sealed
 word for word — 41 before the answer, 71 after it.
 
+## How it works
+
+`main.py` writes the sealed receipt verbatim to `entry.txt` — no edits, no additions, no trimming.
+
 ## Run
 
 ```bash
